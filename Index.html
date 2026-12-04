@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masjid Al Barokah</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#f2f7f3;color:#18352a}
+a{text-decoration:none}
+.container{max-width:520px;margin:auto;min-height:100vh;background:#fff}
+header{background:linear-gradient(145deg,#0c5b43,#16805d);color:white;text-align:center;padding:42px 22px 34px;border-radius:0 0 28px 28px}
+.mosque{font-size:44px;margin-bottom:10px}
+h1{font-size:30px;letter-spacing:1px}
+.address{margin-top:9px;font-size:14px;line-height:1.5;opacity:.95}
+.content{padding:24px 18px 35px}
+.menu{display:grid;gap:12px}
+.menu button{width:100%;border:0;background:white;border-radius:16px;padding:17px 18px;text-align:left;font-size:16px;font-weight:700;color:#174b38;box-shadow:0 4px 15px rgba(0,0,0,.08);cursor:pointer}
+.menu button span{float:right;font-size:20px}
+.page{display:none;padding:22px 18px 35px}
+.page.active{display:block}
+.back{border:0;background:#e7f1ec;color:#17543d;border-radius:12px;padding:10px 15px;font-weight:bold;margin-bottom:20px;cursor:pointer}
+.page h2{color:#0b6045;font-size:23px;margin-bottom:17px}
+.card{background:#f8fbf9;border-left:4px solid #16805d;border-radius:12px;padding:15px;margin-bottom:12px;line-height:1.6}
+.card h3{font-size:17px;margin-bottom:7px;color:#174b38}
+ul,ol{padding-left:24px}.card li{margin:5px 0}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.footer{text-align:center;padding:22px;color:#6b8076;font-size:12px}
+@media(max-width:430px){h1{font-size:26px}.columns{grid-template-columns:1fr}.menu button{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header id="home">
+<div class="mosque">🕌</div>
+<h1>MASJID AL BAROKAH</h1>
+<div class="address">Nglarangan, Pundung Sari, Trucuk, Klaten</div>
+</header>
+
+<section class="content" id="homeMenu">
+<div class="menu">
+<button onclick="openPage('pengurus')">Pengurus Masjid <span>›</span></button>
+<button onclick="openPage('jadwalPengajian')">Jadwal Pengajian <span>›</span></button>
+<button onclick="openPage('piket')">Piket Tidur Masjid <span>›</span></button>
+<button onclick="openPage('mubaligh')">Mubaligh / Mubalighot <span>›</span></button>
+<button onclick="openPage('ngaji')">Ngaji Muda-Mudi <span>›</span></button>
+<button onclick="openPage('baca')">Jadwal Baca Teks <span>›</span></button>
+<button onclick="openPage('khotbah')">Jadwal Khotbah Sholat Jum'at <span>›</span></button>
+<button onclick="openPage('ukhra')">Daftar Ukhra Penyampaian Teks <span>›</span></button>
+</div>
+</section>
+
+<section class="page" id="pengurus">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>PENGURUS KELOMPOK MAWUNG</h2>
+<div class="card">
+<h3>Kl. Klp</h3><div>Bp. H. Kusnin Abdul Ghofur</div>
+</div>
+<div class="card"><h3>Wakil</h3><div>Bp. Totok<br>Bp. Sholeh</div></div>
+<div class="card"><h3>Penerobos</h3><div>Bp. H. Hasto<br>Bp. Syahid</div></div>
+<div class="card"><h3>KU</h3><div>Bp. Pardiyo<br>Bp. Joko<br>Bp. Waluyo<br>Bp. Darto<br>Bp. Syahid<br>Bp. Sholeh</div></div>
+<div class="card"><h3>Mubaligh</h3><div>Bp. Sholeh<br>Bp. Adam<br>Bp. Syahid<br>Bp. Isa<br>Mas. Yusuf</div></div>
+<div class="card"><h3>Aghnia</h3><div>Bp. Sugeng<br>Ibu. Hariyah<br>Ibu. Ika<br>Bp. Totok<br>Ibu. Bila<br>Bp. Mustofa</div></div>
+<div class="card"><h3>Sekretaris</h3><div>Bp. Rachmad<br>Bp. Ishaq</div></div>
+</section>
+
+
+<section class="page" id="jadwalPengajian">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>JADWAL PENGAJIAN KELOMPOK MAWUNG</h2>
+<div class="card"><h3>Minggu</h3><strong>Habis Maghrib</strong><br>Ngaji keluarga<br><br><strong>Habis Isya</strong><br>Libur</div>
+<div class="card"><h3>Senin</h3><strong>Habis Maghrib</strong><br>Bukhori<br><br><strong>Habis Isya</strong><br>Ngaji muda mudi desa</div>
+<div class="card"><h3>Selasa</h3><strong>Habis Maghrib</strong><br>Ngaji doa doa<br><br><strong>Habis Isya</strong><br>Ngaji muda mudi kelompok</div>
+<div class="card"><h3>Rabu</h3><strong>Habis Maghrib</strong><br>Ngaji pra remaja<br>Libur<br><br><strong>Habis Isya</strong><br>Ngaji kelompok</div>
+<div class="card"><h3>Kamis</h3><strong>Habis Maghrib</strong><br>Ngaji pra remaja<br>Bukhori<br><br><strong>Habis Isya</strong><br>Ngaji desa</div>
+<div class="card"><h3>Jumat</h3><strong>Habis Maghrib</strong><br>Libur<br><br><strong>Habis Isya</strong><br>Ngaji muda mudi kelompok</div>
+<div class="card"><h3>Sabtu</h3><strong>Habis Maghrib</strong><br>Libur<br><br><strong>Habis Isya</strong><br>Ngaji kelompok</div>
+</section>
+
+<section class="page" id="piket">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>DAFTAR PIKET TIDUR MASJID</h2>
+<div class="card"><h3>Group 1</h3>Kusnin<br>Darto</div>
+<div class="card"><h3>Group 2</h3>Sholeh<br>Pardiyo</div>
+<div class="card"><h3>Group 3</h3>Syahid<br>Joko</div>
+<div class="card"><h3>Group 4</h3>Waluyo<br>Adam</div>
+<div class="card"><h3>Group 5</h3>Hasto<br>Anwar</div>
+<div class="card"><h3>Group 6</h3>Totok<br>Parmin</div>
+<div class="card"><h3>Group 7</h3>Ishaq<br>Adam</div>
+</section>
+
+<section class="page" id="mubaligh">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>MUBALIGH MUBALIGHOT KELOMPOK MAWUNG</h2>
+<div class="card"><ol>
+<li>Mas / mba MT</li><li>Ibu. Umi Salamah</li><li>Ibu. Umi Atiyah</li>
+<li>Ibu. Siti Zulaikha</li><li>Ibu. Fatma</li><li>Ibu. Silfia Tri Rahayu</li>
+<li>Ibu. Atik</li><li>Ibu. Uswatun Khasanah</li><li>Bp. Kusnin Abdul Ghofur</li>
+<li>Bp. Abu Isa Ubaidah</li><li>Bp. M. Syahid</li><li>Bp. M. Sholeh</li>
+<li>Bp. Mukhlis Adam</li><li>Ibu. Yeti Imroatu</li>
+</ol></div>
+</section>
+
+<section class="page" id="ngaji">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>URUTAN NGAJI MUDA MUDI KELOMPOK KELILING</h2>
+<div class="card"><div class="columns">
+<div>1. Mas. Abi<br>2. Mba. Putri<br>3. Mas. Sabiq<br>4. Mas. Fizi</div>
+<div>5. Mba. Fira<br>6. Mba. Vita<br>7. Mba. Sarah<br>8. Mas. Hasan</div>
+</div></div>
+</section>
+
+<section class="page" id="baca">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>JADWAL BACA TEKS DI DAERAH</h2>
+<div class="card"><ol>
+<li>Syahid, Sudarto, Abu Isa</li>
+<li>Sholeh, Pardiyo, Waluyo</li>
+<li>Hasto, Adam, Totok</li>
+</ol></div>
+</section>
+
+<section class="page" id="khotbah">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>JADWAL KHOTBAH SHOLAT JUM'AT</h2>
+<div class="card"><h3>Kliwon</h3>Bp. Kusnin</div>
+<div class="card"><h3>Pahing</h3>Bp. Totok / Bp. Syahid</div>
+<div class="card"><h3>Wage</h3>Bp. Sholeh</div>
+<div class="card"><h3>Legi</h3>Bp. Adam</div>
+<div class="card"><h3>Pon</h3>Bp. Isa / MT</div>
+</section>
+
+<section class="page" id="ukhra">
+<button class="back" onclick="goHome()">← Kembali</button>
+<h2>DAFTAR UKHRA PENYAMPAIAN TEKS</h2>
+<div class="card"><div class="columns">
+<div><h3>Group 1</h3>1. Anwar<br>2. Gito<br>3. Waluyo<br>4. Darto<br>5. Muryanto<br>6. Ishaq<br>7. Pajiyem<br>8. Enggar<br>9. Joko<br>10. Musa</div>
+<div><h3>Group 2</h3>1. Parmin<br>2. Digda<br>3. Yono<br>4. Tutik<br>5. M. Syahid<br>6. Sugeng<br>7. Rachmad<br>8. Wahyono<br>9. Adam<br>10. Kidir</div>
+</div></div>
+<div class="card"><h3>Group 3</h3>1. Kusnin<br>2. Totok<br>3. Sholeh<br>4. Hasto<br>5. Pardiyo<br>6. Yadi<br>7. Zainal<br>8. Isa<br>9. Mustofa / Bila</div>
+</section>
+
+<div class="footer">MASJID AL BAROKAH • Nglarangan, Pundung Sari, Trucuk, Klaten</div>
+</div>
+
+<script>
+function openPage(id){
+ document.getElementById('home').style.display='none';
+ document.getElementById('homeMenu').style.display='none';
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo(0,0);
+}
+function goHome(){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('home').style.display='block';
+ document.getElementById('homeMenu').style.display='block';
+ window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
